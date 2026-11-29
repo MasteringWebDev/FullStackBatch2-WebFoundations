@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Async Await</title>
+</head>
+<body>
+  <script>
+    /*
+      # Async Await
+        - Syntactic sugar/Alternative for promise handling
+        - 'async' keyword: Any function asynchronous
+          - Syntax:
+            - Standard function: async function abc() {}
+            - Anonymous function: const abc = async function() {}
+            - Arrow function: const abc = async () => {}
+        - 'await' keyword:
+          - Can only be used within an 'async' function
+          - Used to pause the execution of the function until the promise is resolved/rejected
+          - Resolve/Reject
+            - Returns the resolved result of the promise if the promise is resolved
+            - Throws an error if the promise is rejected
+        - Syntax:
+          async function handlePromise() {
+            try {
+              const resolvedResult = await promise1
+              console.log('Promise 1 was resolved', resolvedResult)
+            } catch (rejectedResult) {
+              console.log('Promise 1 was rejected', rejectedResult)
+            }
+          }
+
+    */
+
+    // # Example 1
+    // let students = ['Abian', 'Craig', 'Hassan', 'Sharon', 'Mouad']
+    // const promise1 = new Promise((resolve, reject) => {
+    //   setTimeout(() => {
+    //     reject('Something went wrong')
+    //   }, 3000)
+    // })
+
+    // // promise1
+    // //   .then((resolvedResult) => {
+    // //     console.log('Promise 1 was resolved', resolvedResult)
+    // //   })
+    // //   .catch((rejectedResult) => {
+    // //     console.log('Promise 1 was rejected', rejectedResult)
+    // //   })
+
+    // async function handlePromise() {
+    //   try {
+    //     const resolvedResult = await promise1
+    //     console.log('Promise 1 was resolved', resolvedResult)
+    //   } catch (rejectedResult) {
+    //     console.log('Promise 1 was rejected', rejectedResult)
+    //   }
+    // }
+    // handlePromise()
+
+    /*
+      # Example 2: Fetch data from the server, then process that data
+        1. Fetching data from the server: 7 seconds
+        2. Processing that data: 5 seconds
+
+        Total time: 7s + 5s = 12 s
+    */
+
+    // let students = ['Abian', 'Craig', 'Hassan', 'Sharon', 'Mouad']
+    // const fetchStudents = () => new Promise((resolve, reject) => {
+    //   setTimeout(() => {
+    //     resolve(students)
+    //     // reject('COULD NOT FETCH DATA FROM THE SERVER!')
+    //   }, 7000)
+    // })
+
+    // const processStudentsData = () => new Promise((resolve, reject) => {
+    //   setTimeout(() => {
+    //     resolve('DONE')
+    //     // reject('DATA COULD NOT BE PROCESSED')
+    //   }, 5000)
+    // })
+
+    // async function fetchAndProcessData() {
+    //   try {
+    //     const studentsData = await fetchStudents()
+    //     console.log('FETCHED DATA SUCCESSFULLY ✅', studentsData)
+    //     const processingMessage = await processStudentsData()
+    //     console.log('PROCESSED DATA SUCCESSFULLY ✅', processingMessage)
+    //   } catch (error) {
+    //     console.log('SOMETHING WENT WRONG: ', error)
+    //   }
+    // }
+    // fetchAndProcessData()
+
+  </script>
+</body>
+</html>
