@@ -172,6 +172,60 @@
     // function stopTimer() {
     //   clearInterval(timerId)
     // }
+
+     /* --------------- */
+     /*
+        # Browser Environment
+          - JavaScript Engine:
+            - Call Stack: Primitive values; Execution Context (GEC, FECs)
+            - Heap: Objects, Arrays, Functions
+          - Web APIs:
+            - Timer API: setTimeout(), setInterval()
+            - Fetch API: fetch()
+            - Geolocation API
+            - Notification API
+            - Storage API
+          - Task Queues:
+            - It queues all the code blocks which are ready for execution
+            - 2 queues:
+              - Microtask Queue (Priority Queue): Promise callbacks, Async/Await, etc.
+              - Macrotask Queue (Callback Queue): setTimeout(), setInterval(), etc.
+          - Event Loop:
+            - Tracks task queues and call stack
+            - If call stack is empty, event loop checks microtask queue for any pending callbacks
+            - If microtask queue is empty, event loop checks macrotask queue for any pending callbacks
+          - Illustrations:
+            - https://miro.medium.com/v2/resize:fit:1400/1*sbxlfpnxpnzglnD338tE6w.png
+            - https://miro.medium.com/v2/resize:fit:1760/1*a_X8_BfQGJ6oHR-XmuPGRQ.gif
+     */
+
+    /* --------------- */
+    // # Example 1
+    
+    //  console.log(1)
+    //  setTimeout(() => {
+    //   console.log(2)
+    //  }, 2000)
+    //  console.log(3)
+
+    /* --------------- */
+    // # Example 2
+
+    // console.log('START')
+
+    // function timeoutCallback() {
+    //   console.log('TIMEOUT')
+    // }
+    // setTimeout(timeoutCallback, 0)
+
+    // function promiseCallback(res) {
+    //   console.log(res)
+    // }
+    // Promise.resolve('PROMISE')
+    //   .then(promiseCallback)
+
+    // console.log('END')
+
   </script>
 </body>
 </html>
