@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modules in JavaScript</title>
+</head>
+<body>
+  <h1>Users Page</h1>
+  <p>User count: <span id="user-count">0</span></p>
+  <button id="signup-btn">Signup</button>
+  <button id="login-btn">Login</button>
+  <button id="logout-btn">Logout</button>
+  <hr>
+
+  <h1>Products Page</h1>
+  <button id="getAllProducts-btn">Get All Products</button>
+  <button id="getFilteredProducts-btn">Get Filtered Products</button>
+  <button id="getProductDetails-btn">Get Product Details</button>
+  <hr>
+
+  <h1>Cart Page</h1>
+  <p>Cart count: <span id="cart-count">0</span></p>
+  <button id="addToCart-btn">Add to Cart</button>
+  <button id="removeFromCart-btn">Remove from Cart</button>
+  <hr>
+
+  <h1>Orders Page</h1>
+  <button id="confirmOrder-btn">Confirm Order</button>
+  <button id="cancelOrder-btn">Cancel Order</button>
+  <hr>
+
+  <h1>Promotion Page</h1>
+  <button id="registerFromPromotion-btn">Register from Promotion</button>
+  <hr>
+
+  <h1>Landing Page</h1>
+  <button id="showAllProducts-btn">Show all products in landing page</button>
+  <button id="showFilteredProducts-btn">Show filtered products in landing page</button>
+
+  <script>
+    /*
+      # Modules in JavaScript:
+        - Collection of code related to a particular functionality
+        - Benefits:
+          - Improves readability and maintainability of code
+          - Avoids redundancy
+        - Syntax:
+          <script src="index.js" type="module">
+        - Import/Export:
+          - Import: An internal entity sent outside
+          - Export: An external entity brought inside
+        - Types of exports:
+          - Default export: A single value exported from a module
+            - Syntax: export default entity
+          - Named export: Multiple values exported from a module
+            - Syntax: export { entity1, entity2, ... }
+        - Types of imports:
+          - Default import: Import a default exported entity
+            - Syntax: import entity from "path/to/module"
+          - Named import: Import a named exported entity
+            - Syntax: import { entity1, entity2, ... } from "path/to/module"
+        - Rename during import:
+          - Default import: Call the entity by a different name directly
+            - Syntax: import newName from "path/to/module"
+          - Named import: Call the entity by a different name directly
+            - Syntax: import { entity1 as newName1, entity2 as newName2, ... } from "path/to/module"
+
+        - Relative path:
+          - ../: Parent directory
+          - ./: Current directory
+          - /: Child directory
+
+    */
+  </script>
+  <script src="index.js" type="module"></script>
+  <script src="modules/user.js" type="module"></script>
+  <script src="modules/product.js" type="module"></script>
+  <script src="modules/cart.js" type="module"></script>
+  <script src="modules/order.js" type="module"></script>
+</body>
+</html>
